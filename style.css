@@ -1,0 +1,218 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1c1c1c, #330000);
+  color: #ddd;
+  margin: 0;
+}
+
+/* Logo */
+header{
+  display:flex;
+  align-items:center;
+  padding:20px;
+}
+.logo{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+.drm{
+  font-family: 'Oswald', sans-serif;
+  font-weight:700;
+  font-size:28px;
+  color:#ffcc33;
+}
+.motikam{
+  font-family: 'Pacifico', cursive;
+  font-size:24px;
+  color:#ffcc33;
+  letter-spacing:1px;
+}
+
+/* Titres principaux */
+.main-title{
+  font-size:50px;
+  font-weight:800;
+  text-align:center;
+  color:#ffcc33;
+  margin-bottom:10px;
+}
+.production{
+  font-size:36px;
+  font-weight:700;
+  text-align:center;
+  color:#ffcc33;
+  margin-bottom:30px;
+}
+.section-title{
+  text-align:center;
+  font-size:36px;
+  font-weight:700;
+  color:#ffcc33;
+  margin-bottom:40px;
+}
+
+/* Bottom buttons STUDIO / WORKFLOW / HISTORY */
+.bottom-links{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  margin-top:20px;
+}
+.bottom-links button{
+  background: rgba(60,60,60,0.85);
+  color: #88bb88;
+  border:none;
+  padding:12px 22px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:700;
+  font-size:16px;
+  transition: all 0.3s ease;
+}
+.bottom-links button:hover{
+  color:#ffcc33;
+  transform: scale(1.08);
+  background: rgba(80,80,80,0.95);
+}
+
+/* Sections info interactives */
+.info-section{
+  display:none;
+  background: rgba(50,50,50,0.85);
+  color:#ddd;
+  padding:30px;
+  margin:20px auto;
+  border-radius:10px;
+  width:80%;
+  box-shadow:0 3px 8px rgba(0,0,0,0.3);
+}
+.info-section.active{
+  display:block;
+}
+
+/* Workflow images */
+.images{
+  display:flex;
+  gap:15px;
+  justify-content:center;
+  margin-bottom:20px;
+}
+.images img{
+  width:30%;
+  border-radius:10px;
+}
+.large{
+  width:60%;
+  display:block;
+  margin:0 auto;
+  border-radius:10px;
+}
+
+/* Cards Events */
+.card{
+  background: rgba(50,50,50,0.85);
+  padding:30px;
+  margin:20px;
+  border-radius:10px;
+  box-shadow:0 3px 8px rgba(0,0,0,0.3);
+  color:#ddd;
+  font-size:16px;
+  font-weight:600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.card:hover{
+  transform: scale(1.05);
+  background: rgba(70,70,70,0.95);
+  color:#ffcc33;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+}
+
+/* Contact */
+.contact-card{
+  background: rgba(50,50,50,0.85);
+  padding:30px;
+  border-radius:10px;
+  width:350px;
+  margin:20px auto;
+  text-align:center;
+  color:#ddd;
+}
+.contact-icons{
+  margin-top:15px;
+  font-size:20px;
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  color:#88bb88;
+}
+
+/* Lecteur audio */
+.player{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background: rgba(50,50,50,0.85);
+  padding:10px;
+  border-radius:10px;
+  display:flex;
+  align-items:center;
+}
+.controls button{
+  background:none;
+  border:none;
+  font-size:18px;
+  margin:5px;
+  cursor:pointer;
+  color:#88bb88;
+}
+.controls button:hover{
+  color:#bb8888;
+}
+.controls input[type="range"]{
+  width:100px;
+  margin-left:10px;
+  vertical-align:middle;
+}
+
+/* Vinyle */
+#vinyle-menu{
+  position: fixed;
+  top:20px;
+  right:20px;
+  z-index:1000;
+}
+#vinyle{
+  width:80px;
+  height:80px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+}
+.rotating i{
+  animation: spin 3s linear infinite;
+}
+@keyframes spin{
+  from{transform:rotate(0deg);}
+  to{transform:rotate(360deg);}
+}
+#vinyle-options{
+  display:none;
+  position:absolute;
+  top:90px;
+  right:0;
+  flex-direction:column;
+  background: rgba(30,30,30,0.95);
+  padding:10px;
+  border-radius:8px;
+}
+#vinyle-options a{
+  color:#88bb88;
+  text-decoration:none;
+  padding:5px 10px;
+}
+#vinyle-options a:hover{
+  color:#bb8888;
+}

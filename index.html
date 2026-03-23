@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEEP ROOTS MOVEMENT PRODUCTION</title>
+  
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#ffcc33">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="vinyle-menu">
+  <div id="vinyle" onclick="toggleMenu()">
+    <i class="fa-solid fa-music fa-3xl"></i>
+  </div>
+  <div id="vinyle-options">
+    <a href="#home">Accueil</a>
+    <a href="#workflow">Workflow</a>
+    <a href="#events">Events</a>
+    <a href="#contact">Contact</a>
+  </div>
+</div>
+
+<header>
+  <div class="logo">
+    <span class="drm">DRM PRODUCTION</span>
+    <span class="motikam">MOTIKAM</span>
+  </div>
+</header>
+
+<section id="home">
+  <h2 class="main-title">DEEP ROOTS MOVEMENT</h2>
+  <h3 class="production">PRODUCTION</h3>
+
+  <div class="bottom-links">
+    <button onclick="showInfo('studio')">STUDIO DETAILS</button>
+    <button onclick="showInfo('workflow')">WORKFLOW INFO</button>
+    <button onclick="showInfo('history')">HISTORY</button>
+  </div>
+
+  <div id="info-studio" class="info-section">
+    <h3>STUDIO DETAILS</h3>
+    <p>Notre studio est équipé de matériel pro 2026 avec cabines insonorisées, consoles analogiques et numériques.</p>
+  </div>
+
+  <div id="info-workflow" class="info-section">
+    <h3>WORKFLOW INFO</h3>
+    <p>Enregistrement, mixage, mastering et livrable final dans les meilleures conditions.</p>
+  </div>
+
+  <div id="info-history" class="info-section">
+    <h3>HISTORY</h3>
+    <p>Fondée pour offrir un studio moderne avec des collaborations locales et internationales.</p>
+  </div>
+</section>
+
+<section id="workflow">
+  <h2 class="section-title">WORKFLOW</h2>
+  <div class="images">
+    <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d" alt="Studio 1">
+    <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04" alt="Studio 2">
+    <img src="https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2" alt="Studio 3">
+  </div>
+  <img class="large" src="https://images.unsplash.com/photo-1497032205916-ac775f0649ae" alt="Console">
+</section>
+
+<section id="events">
+  <h2 class="section-title">EVENTS</h2>
+  <div class="card">Upcoming Events</div>
+  <div class="card">Promotions</div>
+  <div class="card">References</div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">CONTACT</h2>
+  <div class="contact-card">
+    <h3>MOTIKAM</h3>
+    <p><strong>Nom :</strong> CONSTANCE JIANNOT</p>
+    <p><strong>Adresse :</strong> Henrietta</p>
+    <p><strong>Téléphone :</strong> 54756909</p>
+    <p><strong>Email :</strong> mosunkarim2@gmail.com</p>
+  </div>
+</section>
+
+<div class="player">
+  <audio id="audio"></audio>
+  <div class="controls">
+    <button onclick="prevSong()">⏮</button>
+    <button onclick="playPause()">▶</button>
+    <button onclick="nextSong()">⏭</button>
+    <input type="range" id="volume" min="0" max="1" step="0.01" value="0.5">
+  </div>
+</div>
+
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js')
+        .then(reg => console.log('PWA opérationnelle !'))
+        .catch(err => console.log('Erreur PWA:', err));
+    });
+  }
+</script>
+<script src="script.js"></script>
+</body>
+</html>

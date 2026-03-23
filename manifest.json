@@ -1,0 +1,21 @@
+{
+  "name": "Deep Roots Movement Production",
+  "short_name": "DRM Production",
+  "description": "Studio de production musicale moderne",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#1c1c1c",
+  "theme_color": "#ffcc33",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
